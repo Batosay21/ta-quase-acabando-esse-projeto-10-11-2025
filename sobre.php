@@ -165,15 +165,6 @@ if (empty($_SERVER['HTTPS']) || $_SERVER['HTTPS'] === 'off') {
 </html>
 <script src="theme.js"></script>
   <script>
-      const menuHamburguerElemento = document.getElementById('menuHamburguerElementoId');
-      const navbarLinks = document.getElementById('navBarLinksId');
-      
-      if (menuHamburguerElemento) {
-        menuHamburguerElemento.addEventListener('click', function() {
-          navbarLinks.classList.toggle('active');
-        });
-      }
-
       // Adicionar animação de digitação no título
       const title = document.querySelector('.about-title');
       const originalText = title.textContent;

@@ -1,4 +1,5 @@
 const navBarElemento = document.getElementById("navBarElementoId");
+const navBarLogo = document.getElementById("navBarLogoId");
 const navBarLinks = document.getElementById("navBarLinksId");
 const navBarLinksLi = document.querySelectorAll("#navBarLinksId li");
 let navBarClickContagem = 0;
@@ -66,7 +67,12 @@ const homePageWindowLargura = window.matchMedia("(max-width: 768px)");
 
 menuHamburguerElemento.addEventListener("click", () => { 
   navBarClickContagem++;
-  if (navBarClickContagem === 1) {navBarLinks.style.opacity = 1;}
+  if (navBarClickContagem === 1) {
+    navBarLinks.style.opacity = 1;
+    navBarLinksLi.forEach((li => {
+      li.style.pointerEvents = "all";
+    }))
+  }
   else {
     navBarLinks.style.opacity = 0; 
     navBarClickContagem = 0;
