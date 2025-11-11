@@ -52,6 +52,11 @@ if (empty($_SERVER['HTTPS']) || $_SERVER['HTTPS'] === 'off') {
         </li>   
         <li><a href="dicas.php"><i class="fas fa-lightbulb"></i> Dicas </a></li> <!-- NOVO BOTÃO DICAS -->
         <!-- <li><a href="#"><i class="fa fa-bell" id="notificacoesIcone"></i> Notificações </a></li> -->
+        <li> 
+          <a href="logout.php" class="sair-link">
+            <i class="fas fa-sign-out-alt"></i> Deslogar
+          </a>
+        </li>
         <li class="modoEscuroClaroElemento" id="modoEscuroClaroElementoId">
             <a><i class="fas fa-moon"></i> Modo </a>
         </li>
@@ -176,7 +181,7 @@ if (empty($_SERVER['HTTPS']) || $_SERVER['HTTPS'] === 'off') {
   </div>
   
 
-  
+  <script src="../script.js"></script>
   <script src="sobreScript.js"></script>
   <script src="index_php.js"></script>
   <script src="../theme.js"></script>

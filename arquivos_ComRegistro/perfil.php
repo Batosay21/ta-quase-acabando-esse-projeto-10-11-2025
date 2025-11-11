@@ -41,13 +41,15 @@ if (!isset($_SESSION['logado']) || $_SESSION['logado'] !== true) {
 <body>
     <nav class="navBarElemento" id="navBarElementoId"> <!-- HOMEPAGE: NAVBAR -->
         <div class="navBarContainer"> 
-        <div class="navBarLogo" id="navBarLogoId"><a href="#"> SafeLinks </a></div> <!-- HOMEPAGE: NAVBAR, LOGO -->
+        <div class="navBarLogo" id="navBarLogoId"><a href="index.php"> SafeLinks </a></div> <!-- HOMEPAGE: NAVBAR, LOGO -->
             <ul class="navBarLinks" id="navBarLinksId"> <!-- HOMEPAGE: NAVBAR, ÍCONES COM LINKS -->
                 <li><a href="./index.php"><i class="fas fa-home"></i> Início </a></li>
                 <!-- <li><a href="#"><i class="fa fa-bell" id="notificacoesIcone"></i> Notificações </a></li>  -->
                 <li><a href="sobre.php"><i class="fa-solid fa-circle-info"></i> Sobre </a></li> 
                 <li><a href="dicas.php"><i class="fa-solid fa-lightbulb"></i> Dicas </a></li>
-                <li class="modoEscuroClaroElemento" id="modoEscuroClaroElementoId"><i class="fas fa-moon"></i></li> <!-- <= CONCERTO NESCESSÁRIO! -->
+                <li class="modoEscuroClaroElemento" id="modoEscuroClaroElementoId">
+                <a><i class="fas fa-moon"></i> Modo </a>
+                </li>
                 <li> 
                     <a href="logout.php" class="sair-link">
                         <i class="fas fa-sign-out-alt"></i> Deslogar
@@ -60,7 +62,7 @@ if (!isset($_SESSION['logado']) || $_SESSION['logado'] !== true) {
         </div>
     </nav>
     
-    <div class="perfilContainer">
+    <div class="perfilContainer" id="perfilContainerID"> <!-- PERFIL: CONTAINER PRINCIPAL -->
               <nav class="perfilNavbarEsquerdo" id="perfilNavbarEsquerdoID"> <!-- PERFIL: NAVBAR LATERAL ESQUERDO -->
             <div class="perfilNavbarEsquerdoDiv" id="perfilNavbarEsquerdoDivID">
                 <button> PERFIL <i class="fa-solid fa-angle-up" id="perfilNavbarEsquerdoButtonArrowIcon"></i> </button>   

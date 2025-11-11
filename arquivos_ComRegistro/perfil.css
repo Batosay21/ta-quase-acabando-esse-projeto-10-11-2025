@@ -27,7 +27,7 @@
 
     animation: perfilNavBarEsquerdoShow 2.5s forwards;
 
-    z-index: 2;
+    /* z-index: 2; */
 }
     body.dark-mode .perfilNavbarEsquerdo {
         background: rgba(55, 55, 72);
@@ -127,7 +127,7 @@
 
     justify-content: center;
 
-    z-index: 1;
+    /* z-index: -1; <= VER DEPOIS*/
 
     display: none;
 }

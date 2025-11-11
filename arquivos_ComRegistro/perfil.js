@@ -1,3 +1,4 @@
+const perfilContainer = document.getElementById("perfilContainerID");
 const perfilNavbarEsquerdo = document.getElementById("perfilNavbarEsquerdoID");
 const perfilNavbarEsquerdoDiv = document.getElementById("perfilNavbarEsquerdoDivID");
 const perfilNavbarEsquerdoPerfilButton = document.querySelector(".perfilNavbarEsquerdoDiv button");
@@ -28,7 +29,6 @@ let perfilLiClick = 0;
 perfilNavbarEsquerdoPerfilLi.forEach(li => {
     li.addEventListener('click', function() {
         perfilLiClick++;
-        voltarPerfilUlTexto.textContent = li.textContent;
         
         // Ocultar todas as seções
         document.querySelectorAll('.section-content').forEach(section => {

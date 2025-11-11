@@ -54,6 +54,11 @@ if (empty($_SERVER['HTTPS']) || $_SERVER['HTTPS'] === 'off') {
         </li>        
         <!-- <li><a href="#"><i class="fa fa-bell" id="notificacoesIcone"></i> Notificações </a></li> -->
         <li><a href="sobre.php"><i class="fa-solid fa-circle-info"></i> Sobre </a></li>
+        <li> 
+          <a href="logout.php" class="sair-link">
+            <i class="fas fa-sign-out-alt"></i> Deslogar
+          </a>
+        </li>
         <li class="modoEscuroClaroElemento" id="modoEscuroClaroElementoId">
             <a><i class="fas fa-moon"></i> Modo </a>
         </li>

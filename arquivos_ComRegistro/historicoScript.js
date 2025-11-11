@@ -1,25 +1,25 @@
 
-const menuHamburguerElemento = document.getElementById("menuHamburguerElementoId");
-const navBarLinks = document.getElementById("historicoNavBarLinksID");
+// const menuHamburguerElemento = document.getElementById("menuHamburguerElementoId");
+// const navBarLinks = document.getElementById("historicoNavBarLinksID");
 const homePageWindowLargura = window.matchMedia("(max-width: 768px)");
-let navBarClickContagem = 0;
+// let navBarClickContagem = 0;
 
-// MENU HAMBURGUER: FUNÇÕES
-menuHamburguerElemento.addEventListener("click", () => { 
-  navBarClickContagem++;
-  if (navBarClickContagem === 1) {navBarLinks.style.opacity = 1;}
-  else {
-    navBarLinks.style.opacity = 0; 
-    navBarClickContagem = 0;
-  }
-});
-homePageWindowLargura.addEventListener("change", () => {
-  if (!homePageWindowLargura.matches) {
-      navBarLinks.style.opacity = 1;
-      navBarClickContagem = 0;
-  }
-  else {navBarLinks.style.opacity = 0;}
-});
+// // MENU HAMBURGUER: FUNÇÕES
+// menuHamburguerElemento.addEventListener("click", () => { 
+//   navBarClickContagem++;
+//   if (navBarClickContagem === 1) {navBarLinks.style.opacity = 1;}
+//   else {
+//     navBarLinks.style.opacity = 0; 
+//     navBarClickContagem = 0;
+//   }
+// });
+// homePageWindowLargura.addEventListener("change", () => {
+//   if (!homePageWindowLargura.matches) {
+//       navBarLinks.style.opacity = 1;
+//       navBarClickContagem = 0;
+//   }
+//   else {navBarLinks.style.opacity = 0;}
+// });
 
 
 

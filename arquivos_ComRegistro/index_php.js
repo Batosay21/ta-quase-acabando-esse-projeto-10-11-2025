@@ -10,9 +10,9 @@ const modal = document.getElementById("profileModal");
 const btn = document.getElementById("openProfileModal");
 const span = document.getElementsByClassName("close")[0];
 
-user_menu.addEventListener("click", function() {
-  modal.style.display = "block";
-})
+// user_menu.addEventListener("click", function() {
+//   modal.style.display = "block";
+// })
 
 span.onclick = function() {
   modal.style.display = "none";
